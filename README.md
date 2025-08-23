@@ -1,6 +1,19 @@
 <div align="left">
 
-ESP32, specifically WT32_ETH01, code to run a https server w/ API calls to turn on LED strings and 12v water pumps. The code can be modified to use Wifi if desired.
+ESP32, specifically WT32_ETH01, code to run a https server w/ API calls to turn on LED strings and 12v water pumps. The code can be modified to use Wifi if desired. <br>
+The certs are self signed certs I generated on a VM, there are many ways to create certs, the below code will convert them to the proper format: <br>
+
+
+### Create header files
+echo "#ifndef CERT_H_" > ./cert.h <br>
+echo "#define CERT_H_" >> ./cert.h <br>
+xxd -i pub.der >> ./cert.h <br>
+echo "#endif" >> ./cert.h <br>
+
+echo "#ifndef PRIVATE_KEY_H_" > ./private_key.h <br>
+echo "#define PRIVATE_KEY_H_" >> ./private_key.h <br>
+xxd -i priv.der >> ./private_key.h <br>
+echo "#endif" >> ./private_key.h <br>
 
 ### Board Libraries:
 esp32 (by Espressif Systems) 3.0.5
