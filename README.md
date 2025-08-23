@@ -31,9 +31,10 @@ HTTPS_Server_Generic --> I modified Khoi Hoang's code to align with current ardu
 ### Partition Scheme
 In the IDE, select Tools --> Partition Scheme --> No OTA (2MB ADD / 2MB SPIFFS)
 
-### I used a few examples/helpful sites to create this, these are the ones I remember:
+### Based initially on: 
+https://github.com/khoih-prog/WebServer_WT32_ETH01/tree/main <br>
+### Helpful sites used to create this (the ones I remember anyway):
 https://randomnerdtutorials.com/esp32-web-server-arduino-ide/ <br>
 https://www.hackerspace-ffm.de/wiki/index.php?title=WT32-ETH01_ESP32_Modul_mit_LAN&mobileaction=toggle_view_desktop <br>
-https://github.com/khoih-prog/WebServer_WT32_ETH01/tree/main <br>
 https://github.com/fhessel/esp32_https_server <br>
 </div>
