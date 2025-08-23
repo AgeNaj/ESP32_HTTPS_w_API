@@ -16,14 +16,30 @@ xxd -i priv.der >> ./private_key.h <br>
 echo "#endif" >> ./private_key.h <br>
 
 ### Board Libraries:
-esp32 (by Espressif Systems) 3.0.5
+esp32 (by Espressif Systems) 3.0.5 <br>
+esp32 (by Espressif Systems) 3.3.0 works if you modify WebServer_WT32_ETH01.h: <br>
+change: <br>
+<code>#if ESP32 <br>
+  #warning Using ESP32 architecture for WebServer_WT32_ETH01 <br>
+  #define BOARD_NAME      "WT32-ETH01" <br>
+#else <br>
+  #error This code is designed to run on ESP32 platform! Please check your Tools->Board setting. <br>
+#endif </code> <br>
+to: <br>
+<code>#if defined(ESP32) <br>
+  #warning Using ESP32 architecture for WebServer_WT32_ETH01 <br>
+  #define BOARD_NAME      "WT32-ETH01" <br>
+#else   <br>
+  #error This code is designed to run on ESP32 platform! Please check your Tools->Board setting. <br>
+#endif</code><br>
+
 
 ### Library packages
-Adafruit BusIO 1.16.3<br>
-Adafruit GFX Library 1.11.11<br>
-Adafruit NeoPixel 1.12.4<br>
-Adafruit SSD1306 2.5.13<br>
-Adafruit Unified Sensor 1.1.14<br>
+Adafruit BusIO 1.17.2<br>
+Adafruit GFX Library 1.12.1<br>
+Adafruit NeoPixel 1.15.1<br>
+Adafruit SSD1306 2.5.15<br>
+Adafruit Unified Sensor 1.1.15<br>
 WebServer_WT32_ETH01 (by Khoi Hoang) 1.5.1<br>
 Functional-Vlpp (by Khoi Hoang) 1.0.2<br>
 HTTPS_Server_Generic --> I modified Khoi Hoang's code to align with current ardurino libraries. I forked his repo and added my changes.
