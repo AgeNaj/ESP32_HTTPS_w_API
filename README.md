@@ -1,0 +1,23 @@
+ESP32, specifically WT32_ETH01, code to run a https server interface and API calls to turn on LED strings and 12v water pumps. The code can be modified to use Wifi if desired.
+
+Board Libraries:
+esp32 (by Espressif Systems) 3.0.5
+
+Library packages
+Adafruit BusIO 1.16.3
+Adafruit GFX Library 1.11.11
+Adafruit NeoPixel 1.12.4
+Adafruit SSD1306 2.5.13
+Adafruit Unified Sensor 1.1.14
+WebServer_WT32_ETH01 (by Khoi Hoang) 1.5.1
+Functional-Vlpp (by Khoi Hoang) 1.0.2
+
+HTTPS_Server_Generic --> I modified Khoi Hoang's code to align with current ardurino libraries. I forked his repo and added my changes.
+
+In the IDE, select Tools --> Partition Scheme --> No OTA (2MB ADD / 2MB SPIFFS)
+
+I used a few examples/helpful sites to create this, these are the ones I remember:
+https://randomnerdtutorials.com/esp32-web-server-arduino-ide/
+https://www.hackerspace-ffm.de/wiki/index.php?title=WT32-ETH01_ESP32_Modul_mit_LAN&mobileaction=toggle_view_desktop
+https://github.com/khoih-prog/WebServer_WT32_ETH01/tree/main
+https://github.com/fhessel/esp32_https_server
